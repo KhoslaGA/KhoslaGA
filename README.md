@@ -41,14 +41,9 @@ I've sat on the other side of the model. I know what an underwriter will ask, wh
 
 Predicts whether a diabetic patient will be readmitted within 30 days, then runs like a real service: tracked, served, monitored and retrained.
 
-```mermaid
-flowchart LR
-    A[Patient records] --> B[XGBoost +<br/>calibration]
-    B --> C[FastAPI<br/>on Docker]
-    C --> D{Drift check<br/>PSI}
-    D -- drifted --> E[Retrain +<br/>MLflow registry]
-    E --> C
-```
+<p align="center">
+  <b>📥 Patient records</b> → <b>🌲 XGBoost + calibration</b> → <b>🚀 FastAPI on Docker</b> → <b>📈 Drift check (PSI)</b> → <b>🔁 Retrain + MLflow registry</b>
+</p>
 
 | What it shows | Result |
 |---|---|
