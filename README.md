@@ -9,21 +9,21 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/gautam-khosla-b53605130/"><img src="https://img.shields.io/badge/LinkedIn-Gautam%20Khosla-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <img src="https://img.shields.io/badge/Based%20in-Greater%20Toronto%20Area-0f5257?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Based in the Greater Toronto Area"/>
-  <img src="https://img.shields.io/badge/Focus-Insurance%20ML%20%26%20MLOps-2dd4bf?style=for-the-badge" alt="Focus: insurance ML and MLOps"/>
+  <img src="https://img.shields.io/badge/Focus-Insurance%20%26%20Banking%20ML-2dd4bf?style=for-the-badge" alt="Focus: insurance and banking ML"/>
 </p>
 
 ---
 
 ## 👋 About me
 
-I spent **8 years as a licensed P&C insurance broker** in Ontario, quoting, placing and explaining risk to real clients. Now I build the machine-learning side of insurance: models that price risk, flag claims, and stay honest once they're in production.
+I spent **8 years as a licensed P&C insurance broker** in Ontario, quoting, placing and explaining risk to real clients. Now I build the machine-learning side of insurance and banking: models that price risk, score credit, and stay honest once they're in production.
 
 I've sat on the other side of the model. I know what an underwriter will ask, why six months of cover isn't twelve, and what a client does when a "probability" turns out to be anything but.
 
 - 🛡️ **Insurance insider:** RIBO-licensed P&C broker; LLQP-licensed (life & health) since 2019
 - 🎓 **Machine Learning & AI:** PG program, IIIT-Bangalore · MSc, Liverpool John Moores University (thesis in progress, 2027)
 - ⚙️ **I ship to production:** I run a small web-development company, so deployment, CI/CD and uptime are day-to-day work, not theory
-- 🔭 **Building now:** claim-frequency models on 678,000 real motor-insurance policies
+- 🔭 **Building now:** a motor-insurance pricing model on 678,000 real policies: GLM vs GBM, severity, and what a new rate does to customers
 - 💬 **Ask me about:** insurance pricing, claims data, and why your model's probabilities need calibrating
 
 ## 🧭 Broker brain, engineer hands
@@ -34,12 +34,13 @@ I've sat on the other side of the model. I know what an underwriter will ask, wh
 | 📅 Six months of cover isn't twelve | model claim frequency with an exposure offset |
 | 🔍 Underwriters distrust black boxes | start from an explainable GLM, then earn the right to boost |
 | 🚨 Clients notice the day something breaks | ship with tests, CI and drift monitoring |
+| 📜 Regulators always ask "how do you know?" | document every model the way a validator will read it |
 
 ## 🚀 Featured project
 
-### 🏥 [Hospital readmission risk: an end-to-end MLOps pipeline](https://github.com/KhoslaGA/-Hospital-readmissions-mlops-capstone)
+### 🏥 [MLOps reference implementation: hospital readmission risk](https://github.com/KhoslaGA/-Hospital-readmissions-mlops-capstone)
 
-Predicts whether a diabetic patient will be readmitted within 30 days, then runs like a real service: tracked, served, monitored and retrained.
+Predicts whether a diabetic patient will be readmitted within 30 days. The point is the pipeline around the model: tracked, served, calibrated, monitored and retrained.
 
 <p align="center">
   <b>📥 Patient records</b> → <b>🌲 XGBoost + calibration</b> → <b>🚀 FastAPI on Docker</b> → <b>📈 Drift check (PSI)</b> → <b>🔁 Retrain + MLflow registry</b>
@@ -56,11 +57,11 @@ Predicts whether a diabetic patient will be readmitted within 30 days, then runs
 
 | | Project | The question it answers | Stack |
 |---|---|---|---|
-| 🚗 | **Insurance claims EDA + SQL** | Who claims most per year of exposure, by driver age, vehicle and region? | pandas · DuckDB SQL |
-| 📈 | **Claim frequency model** | Where does gradient boosting beat a Poisson GLM, and is it worth the opacity? | statsmodels · XGBoost |
-| 💬 | **Complaint text classifier** | Can customer complaints be routed automatically, and what does TF-IDF miss? | scikit-learn · sentence embeddings |
+| 🚗 | **Motor insurance pricing** (flagship) | Does a GBM price motor risk better than a GLM, and is the rate disruption worth it? | SQL · GLM · GBM · SHAP |
+| 🏦 | **Credit PD scorecard** | Would a bank still choose a scorecard over XGBoost, and how would a validator sign it off? | Databricks · MLflow · XGBoost |
+| 💬 | **Complaint triage** | Which team should get each complaint, and when does an embedding model earn its cost? | scikit-learn · sentence embeddings |
 
-<sub>Built on public data: freMTPL2 (678k French motor policies) and the CFPB consumer complaint database. Releasing early 2027.</sub>
+<sub>Built on public data: freMTPL2 (678k French motor policies), Freddie Mac loan-level data and the CFPB complaint archive. Each project ships with a decision log and model-risk documentation. Releasing from January 2027.</sub>
 
 ## 🧰 Toolbox
 
