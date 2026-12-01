@@ -1,0 +1,117 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f5257,100:2dd4bf&height=190&section=header&text=Gautam%20Khosla&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Insurance%20broker%20%E2%86%92%20ML%20engineer&descSize=18&descAlignY=58" width="100%" alt="Gautam Khosla, insurance broker turned ML engineer"/>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=0F766E&center=true&vCenter=true&width=660&lines=8+years+pricing+risk+as+a+licensed+P%26C+broker;Now+building+the+models+behind+the+price;Poisson+GLMs+%C2%B7+XGBoost+%C2%B7+MLflow+%C2%B7+FastAPI" alt="8 years pricing risk as a licensed P&C broker. Now building the models behind the price."/>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/gautam-khosla-b53605130/"><img src="https://img.shields.io/badge/LinkedIn-Gautam%20Khosla-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <img src="https://img.shields.io/badge/Based%20in-Greater%20Toronto%20Area-0f5257?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Based in the Greater Toronto Area"/>
+  <img src="https://img.shields.io/badge/Focus-Insurance%20ML%20%26%20MLOps-2dd4bf?style=for-the-badge" alt="Focus: insurance ML and MLOps"/>
+</p>
+
+---
+
+## 👋 About me
+
+I spent **8 years as a licensed P&C insurance broker** in Ontario, quoting, placing and explaining risk to real clients. Now I build the machine-learning side of insurance: models that price risk, flag claims, and stay honest once they're in production.
+
+I've sat on the other side of the model. I know what an underwriter will ask, why six months of cover isn't twelve, and what a client does when a "probability" turns out to be anything but.
+
+- 🛡️ **Insurance insider:** RIBO-licensed P&C broker; LLQP-licensed (life & health) since 2019
+- 🎓 **Machine Learning & AI:** PG program, IIIT-Bangalore · MSc, Liverpool John Moores University (thesis in progress, 2027)
+- ⚙️ **I ship to production:** I run a small web-development company, so deployment, CI/CD and uptime are day-to-day work, not theory
+- 🔭 **Building now:** claim-frequency models on 678,000 real motor-insurance policies
+- 💬 **Ask me about:** insurance pricing, claims data, and why your model's probabilities need calibrating
+
+## 🧭 Broker brain, engineer hands
+
+| As a broker I learned… | …so as an ML engineer I |
+|---|---|
+| 🧾 A premium is a promise about the future | calibrate probabilities, not just rank risks |
+| 📅 Six months of cover isn't twelve | model claim frequency with an exposure offset |
+| 🔍 Underwriters distrust black boxes | start from an explainable GLM, then earn the right to boost |
+| 🚨 Clients notice the day something breaks | ship with tests, CI and drift monitoring |
+
+## 🚀 Featured project
+
+### 🏥 [Hospital readmission risk: an end-to-end MLOps pipeline](https://github.com/KhoslaGA/-Hospital-readmissions-mlops-capstone)
+
+Predicts whether a diabetic patient will be readmitted within 30 days, then runs like a real service: tracked, served, monitored and retrained.
+
+```mermaid
+flowchart LR
+    A[Patient records] --> B[XGBoost model]
+    B --> C[Isotonic calibration]
+    C --> D[FastAPI + Docker]
+    D --> E{Drift check<br/>PSI}
+    E -- drifted --> F[Retrain]
+    F --> G[(MLflow registry)]
+    G --> D
+```
+
+| What it shows | Result |
+|---|---|
+| 🎯 **Ranking** | ROC-AUC 0.64 on 13,995 held-out patients |
+| 📏 **Calibration** | Expected calibration error 0.31 → 0.01 after isotonic calibration |
+| 🔁 **Monitoring** | A drifted month (prediction PSI 0.27) triggers a retrain and a new registry version |
+| 🧪 **Engineering** | Unit tests, GitHub Actions CI, a Docker image and a one-click Colab run |
+
+## 🔬 On the workbench
+
+| | Project | The question it answers | Stack |
+|---|---|---|---|
+| 🚗 | **Insurance claims EDA + SQL** | Who claims most per year of exposure, by driver age, vehicle and region? | pandas · DuckDB SQL |
+| 📈 | **Claim frequency model** | Where does gradient boosting beat a Poisson GLM, and is it worth the opacity? | statsmodels · XGBoost |
+| 💬 | **Complaint text classifier** | Can customer complaints be routed automatically, and what does TF-IDF miss? | scikit-learn · sentence embeddings |
+
+<sub>Built on public data: freMTPL2 (678k French motor policies) and the CFPB consumer complaint database. Releasing early 2027.</sub>
+
+## 🧰 Toolbox
+
+**ML & data**
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/>
+  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
+  <img src="https://img.shields.io/badge/XGBoost-1F6FB2?style=for-the-badge" alt="XGBoost"/>
+  <img src="https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black" alt="DuckDB"/>
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/>
+</p>
+
+**MLOps**
+
+<p>
+  <img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" alt="MLflow"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
+  <img src="https://img.shields.io/badge/Evidently-ED0400?style=for-the-badge" alt="Evidently"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+</p>
+
+**Web (my production side)**
+
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
+</p>
+
+**Learning now:** 🧱 Databricks · ☁️ AWS Machine Learning Engineer – Associate
+
+---
+
+<p align="center"><i>"A model is only as good as the decision it improves."</i></p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2dd4bf,100:0f5257&height=110&section=footer" width="100%" alt=""/>
+</p>
