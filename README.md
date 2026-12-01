@@ -43,13 +43,11 @@ Predicts whether a diabetic patient will be readmitted within 30 days, then runs
 
 ```mermaid
 flowchart LR
-    A[Patient records] --> B[XGBoost model]
-    B --> C[Isotonic calibration]
-    C --> D[FastAPI + Docker]
-    D --> E{Drift check<br/>PSI}
-    E -- drifted --> F[Retrain]
-    F --> G[(MLflow registry)]
-    G --> D
+    A[Patient records] --> B[XGBoost +<br/>calibration]
+    B --> C[FastAPI<br/>on Docker]
+    C --> D{Drift check<br/>PSI}
+    D -- drifted --> E[Retrain +<br/>MLflow registry]
+    E --> C
 ```
 
 | What it shows | Result |
